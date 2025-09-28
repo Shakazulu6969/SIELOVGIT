@@ -1,0 +1,523 @@
+﻿e_summer_isles = {
+    color = { 3 166 64 }
+	capital = c_stone_head
+    k_walano = {
+        color = { 3 166 64 }
+	    capital = c_last_lament
+        d_last_lament = {
+            color = { 6 209 111 }
+	        capital = c_last_lament
+            c_last_lament = {
+                color = { 18 180 100 }
+
+                b_last_lament_palace = {
+                    province = 11016
+                    color = { 14 170 95 }
+                }
+                b_last_lament = {
+                    province = 11012
+                    color = { 20 182 102 }
+                }
+                b_last_lament_farms = {
+                    province = 11009
+                    color = { 22 162 92 }
+                }
+                b_isle_of_ilu = {
+                    province = 11034
+                    color = { 40 190 120 }
+                }
+                b_horn_of_kabo = {
+                    province = 11014
+                    color = { 20 150 95 }
+                }
+                b_xendau = {
+                    province = 11005
+                    color = { 16 175 100 }
+                }
+            }
+            c_stone_head = {
+                color = { 20 190 110 }
+                b_stone_head = {
+                    province = 10945
+                    color = { 18 185 108 }
+                }
+            }
+            c_whales_cove = {
+                color = { 24 195 115 }
+
+                b_hoana = {
+                    province = 10994
+                    color = { 50 185 110 }
+                }
+                b_basilisk_cove = {
+                    province = 10984
+                    color = { 58 172 106 }
+                }
+                b_nzogo = {
+                    province = 10990
+                    color = { 72 202 122 }
+                }
+                b_druemne = {
+                    province = 10976
+                    color = { 36 176 101 }
+                }
+            }
+            c_xhadu = {
+                color = { 24 170 100 }
+
+                b_xhadu = {
+                    province = 11017
+                    color = { 24 170 100 }
+                }
+                b_gomneni = {
+                    province = 11006
+                    color = { 30 175 105 }
+                }
+                b_walann = {
+                    province = 11003
+                    color = { 28 180 110 }
+                }
+                b_olhuomne = {
+                    province = 11011
+                    color = { 22 165 98 }
+                }
+            }
+            c_movenga = {
+                color = { 80 190 120 }
+
+                b_movenga = {
+                    province = 11004
+                    color = { 80 190 120 }
+                }
+                b_malima = {
+                    province = 10998
+                    color = { 76 200 122 }
+                }
+                b_ganyo = {
+                    province = 10993
+                    color = { 58 170 105 }
+                }
+                b_red_wolf_den = {
+                    province = 10987
+                    color = { 46 165 96 }
+                }
+                b_bay_of_coral = {
+                    province = 10999
+                    color = { 68 168 114 }
+                }
+            }
+        }
+        d_lotus_port = {
+            color = { 3 166 64 }
+            capital = c_lotus_port
+
+            c_lotus_port = {
+                color = { 8 160 68 }
+                b_the_lotus_garden = {
+                    province = 10971
+                    color = { 18 168 74 }
+                }
+                b_lotus_port = {
+                    province = 10967
+                    color = { 6 168 70 }
+                }
+                b_green_banks = {
+                    province = 10978
+                    color = { 52 172 104 }
+                }
+                b_rainbow_shore = {
+                    province = 10964
+                    color = { 24 152 80 }
+                }
+                b_blooming_grove = {
+                    province = 10970
+                    color = { 20 188 92 }
+                }
+                b_shores_haven = {
+                    province = 10963
+                    color = { 14 132 66 }
+                }
+                b_jhazewe = {
+                    province = 10961
+                    color = { 28 136 78 }
+                }
+            }
+            c_toroye = {
+                color = { 30 170 80 }
+
+                b_toroye = {
+                    province = 10991
+                    color = { 30 170 80 }
+                }
+                b_rivers_head = {
+                    province = 11002
+                    color = { 36 160 78 }
+                }
+                b_jheleka = {
+                    province = 10981
+                    color = { 38 158 85 }
+                }
+                b_panthers_den = {
+                    province = 10983
+                    color = { 48 182 110 }
+                }
+                b_tanzuwe = {
+                    province = 10985
+                    color = { 40 150 70 }
+                }
+            }
+            c_ololo = {
+                color = { 40 170 90 }
+
+                b_ololo = {
+                    province = 10969
+                    color = { 40 170 90 }
+                }
+                b_eye_of_harmony = {
+                    province = 10980
+                    color = { 26 135 80 }
+                }
+                b_greenlands = {
+                    province = 10972
+                    color = { 50 150 96 }
+                }
+                b_spice_shore = {
+                    province = 10966
+                    color = { 36 168 88 }
+                }
+                b_chanda = {
+                    province = 10975
+                    color = { 38 150 84 }
+                }
+            }
+            c_nanzoka = {
+                color = { 60 180 110 }
+
+                b_nanzoka = {
+                    province = 10979
+                    color = { 60 180 110 }
+                }
+                b_temanu = {
+                    province = 10973
+                    color = { 54 173 100 }
+                }
+                b_rubys_trove = {
+                    province = 10974
+                    color = { 40 120 86 }
+                }
+            }
+        }
+        d_walanoka = {
+            color = { 29 135 64 }
+            capital = c_xholohar
+
+            c_xholohar = {
+                color = { 44 150 90 }
+
+                b_the_checkered_forest = {
+                    province = 10965
+                    color = { 44 150 90 }
+                }
+                b_bay_of_dolphins = {
+                    province = 10958
+                    color = { 28 120 70 }
+                }
+                b_halaxho = {
+                    province = 10957
+                    color = { 22 160 88 }
+                }
+            }
+            c_xhoqu = {
+                color = { 29 135 72 }
+
+                b_great_garden = {
+                    province = 10960
+                    color = { 29 135 72 }
+                }
+                b_furred_hills = {
+                    province = 10953
+                    color = { 40 140 84 }
+                }
+                b_deep_heart = {
+                    province = 10954
+                    color = { 24 120 72 }
+                }
+                b_gold_sands = {
+                    province = 10952
+                    color = { 70 155 92 }
+                }
+                b_algos = {
+                    province = 11041
+                    color = { 20 110 68 }
+                }
+            }
+
+            # --- County: Hatharai (lusher)
+            c_hatharai = {
+                color = { 62 165 95 }
+
+                b_walahu = {
+                    province = 10977
+                    color = { 62 165 95 }
+                }
+                b_sleeping_lemur = {
+                    province = 10968
+                    color = { 74 190 110 }
+                }
+                b_cape_sun = {
+                    province = 10986
+                    color = { 120 210 130 }
+                }
+                b_dahono = {
+                    province = 10962
+                    color = { 56 140 90 }
+                }
+                b_zholengos = {
+                    province = 10959
+                    color = { 48 170 96 }
+                }
+            }
+            c_flower_isle = {
+                color = { 38 128 78 }
+
+                b_flower_isle = {
+                    province = 10956
+                    color = { 38 128 78 }
+                }
+            }
+            c_adrano = {
+                color = { 70 140 82 }
+
+                b_banana_cove = {
+                    province = 10946
+                    color = { 58 120 72 }
+                }
+                b_ummuoye = {
+                    province = 10947
+                    color = { 40 110 68 }
+                }
+                b_thundershold = {
+                    province = 11032
+                    color = { 82 150 100 }
+                }
+                b_adrano = {
+                    province = 11035
+                    color = { 70 140 82 }
+                }
+                b_fruitland = {
+                    province = 11029
+                    color = { 50 105 65 }
+                }
+            }
+        }
+        d_tall_trees = {
+            capital = c_tall_trees_town
+            color = { 30 130 44 }
+
+            c_tall_trees_town = {
+                color = { 34 138 54 }
+
+                b_tall_trees_bluff = {
+                    province = 11019
+                    color = { 28 168 68 }
+                }
+                b_tall_trees_town = {
+                    province = 11024
+                    color = { 34 138 54 }
+                }
+                b_tellers_grove = {
+                    province = 11027
+                    color = { 38 120 70 }
+                }
+                b_great_water = {
+                    province = 11030
+                    color = { 34 130 62 }
+                }
+                b_grass_vale = {
+                    province = 11025
+                    color = { 48 110 74 }
+                }
+            }
+
+            c_great_frond = {
+                color = { 60 150 90 }
+                b_plummage_port = {
+                    province = 10955
+                    color = { 60 150 90 }
+                }
+                b_the_dreaming_coast = {
+                    province = 10951
+                    color = { 52 140 82 }
+                }
+                b_gonolu = {
+                    province = 10950
+                    color = { 56 155 88 }
+                }
+                b_the_shield_of_trees = {
+                    province = 10949
+                    color = { 42 135 78 }
+                }
+            }
+            c_xoqono = {
+                color = { 36 146 78 }
+
+                b_blessed_banks = {
+                    province = 11040
+                    color = { 30 126 66 }
+                }
+                b_the_first_waters = {
+                    province = 10948
+                    color = { 26 100 60 }
+                }
+                b_xoqono = {
+                    province = 11039
+                    color = { 36 146 78 }
+                }
+                b_amaye = {
+                    province = 11037
+                    color = { 60 168 92 }
+                }
+                b_dolode = {
+                    province = 11038
+                    color = { 52 134 86 }
+                }
+                b_nozako = {
+                    province = 11028
+                    color = { 58 160 100 }
+                }
+            }
+            c_cape_of_oranges = {
+                color = { 68 160 92 }
+
+                b_cape_of_oranges = {
+                    province = 11007
+                    color = { 68 160 92 }
+                }
+                b_demons_verdant = {
+                    province = 10996
+                    color = { 72 158 96 }
+                }
+                b_greenblack_beach = {
+                    province = 10988
+                    color = { 50 120 72 }
+                }
+                b_xharuxos = {
+                    province = 10989
+                    color = { 66 140 86 }
+                }
+                b_zomodon = {
+                    province = 11000
+                    color = { 80 150 70 }
+                }
+            }
+        }
+
+        d_the_claws = {
+            color = { 81 180 121 }
+            capital = c_forest_cove
+            c_forest_cove = {
+                color = { 86 185 126 }
+                b_forest_cove = {
+                    province = 11020
+                    color = { 86 185 126 }
+                }
+                b_valley_of_berries = {
+                    province = 11008
+                    color = { 84 190 128 }
+                }
+                b_gokon = {
+                    province = 11015
+                    color = { 110 185 160 }
+                }
+                b_rivers_bounty = {
+                    province = 11010
+                    color = { 120 185 130 }
+                }
+                b_chonok = {
+                    province = 11023
+                    color = { 60 178 110 }
+                }
+            }
+            c_mbachagan = {
+                color = { 58 150 100 }
+
+                b_mbachagan = {
+                    province = 11033
+                    color = { 58 150 100 }
+                }
+                b_greathorn = {
+                    province = 11031
+                    color = { 72 150 110 }
+                }
+                b_bazaru = {
+                    province = 11036
+                    color = { 50 140 96 }
+                }
+                b_thickwood_hills = {
+                    province = 11043
+                    color = { 64 130 90 }
+                }
+                b_xhexezo = {
+                    province = 11026
+                    color = { 72 190 120 }
+                }
+            }
+            c_ilunu = {
+                color = { 88 195 134 }
+                b_ilunu = {
+                    province = 11013
+                    color = { 92 168 100 }
+                }
+                b_grassy_grove = {
+                    province = 11022
+                    color = { 88 195 134 }
+                }
+                b_the_leaf_temple = {
+                    province = 11021
+                    color = { 120 200 140 }
+                }
+                b_dolphins_fin = {
+                    province = 11018
+                    color = { 72 160 112 }
+                }
+            }
+            c_brightfish = {
+                color = { 76 175 116 }
+
+                b_adaka = {
+                    province = 10992
+                    color = { 70 165 104 }
+                }
+                b_lovers_jungle = {
+                    province = 11001
+                    color = { 64 140 90 }
+                }
+                b_cape_of_swans = {
+                    province = 10995
+                    color = { 58 160 104 }
+                }
+                b_brightfish = {
+                    province = 10997
+                    color = { 76 175 116 }
+                }
+            }
+        }
+        d_abulu = {
+            color = { 123 176 47 }
+            capital = c_isle_of_women
+
+            c_isle_of_women = {
+                color = { 126 180 60 }
+
+                b_isle_of_women = {
+                    province = 10982
+                    color = { 126 180 60 }
+                }
+                b_abulu = {
+                    province = 11042
+                    color = { 150 210 82 }
+                }
+            }
+        }
+    }
+}

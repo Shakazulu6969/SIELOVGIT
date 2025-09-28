@@ -1,0 +1,525 @@
+﻿10945 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+	7824.1.1 = {
+		buildings = { castle_01 }
+	}
+}
+10946 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10947 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10948 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+}
+10949 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10950 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10951 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+10952 = {
+	culture = summer_rhoynish
+	religion = mother_summer
+	holding = church_holding
+}
+10953 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10954 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10955 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10956 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10957 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+}
+10958 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+10959 = {
+	culture = walani
+	religion = summer_gods_pan
+
+}
+10960 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10961 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+10962 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10963 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10964 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10965 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10966 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+10967 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+	7824.1.1 = {
+		buildings = { city_05 }
+	}
+}
+10968 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+10969 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10970 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+}
+10971 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+	7824.1.1 = {
+		buildings = { castle_04 }
+	}
+}
+10972 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10973 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10974 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10975 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10976 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+	7824.1.1 = {
+		buildings = { temple_01 }
+	}
+}
+10977 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10978 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10979 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10980 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10981 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10982 = {
+	culture = summer_rhoynish
+	religion = mother_summer
+	holding = castle_holding
+}
+10983 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10984 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+	7824.1.1 = {
+		buildings = { castle_02 }
+	}
+}
+10985 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+10986 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10987 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10988 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+}
+10989 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+10990 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10991 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10992 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10993 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10994 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10995 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+10996 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+10997 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+}
+10998 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+	7824.1.1 = {
+		buildings = { castle_01 }
+	}
+}
+10999 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+11000 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+11001 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+11002 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+11003 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+11004 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+	7824.1.1 = {
+		buildings = { castle_02 }
+	}
+}
+11005 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+	7824.1.1 = {
+		buildings = { castle_01 }
+	}
+}
+11006 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+11007 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+11008 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+}
+11009 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+	7824.1.1 = {
+		buildings = { castle_01 }
+	}
+}
+11010 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+11011 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+}
+11012 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+	7824.1.1 = {
+		buildings = { city_02 }
+	}
+}
+11013 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+11014 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+	7824.1.1 = {
+		buildings = { temple_01 }
+	}
+}
+11015 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+11016 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+	7824.1.1 = {
+		buildings = { castle_03 }
+	}
+}
+11017 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+	7824.1.1 = {
+		buildings = { castle_01 }
+	}
+}
+11018 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+11019 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+	7824.1.1 = {
+		buildings = { castle_03 }
+	}
+}
+11020 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+	7824.1.1 = {
+		buildings = { castle_02 }
+	}
+}
+11021 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+11022 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+}
+11023 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+	7824.1.1 = {
+		buildings = { city_02 }
+	}
+}
+11024 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+	7824.1.1 = {
+		buildings = { city_04 }
+	}
+}
+11025 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+11026 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+11027 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+}
+11028 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+11029 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+11030 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+11031 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+}
+11032 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+11033 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+11034 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+	7824.1.1 = {
+		buildings = { temple_01 }
+	}
+}
+11035 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = church_holding
+}
+11036 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+11037 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+11038 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+11039 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = city_holding
+}
+11040 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
+11041 = {
+	culture = walani
+	religion = summer_gods_pan
+}
+11042 = {
+	culture = summer_rhoynish
+	religion = mother_summer
+	holding = castle_holding
+}
+11043 = {
+	culture = walani
+	religion = summer_gods_pan
+	holding = castle_holding
+}
